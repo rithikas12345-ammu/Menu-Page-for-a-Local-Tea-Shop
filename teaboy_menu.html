@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teaboy - Tea Menu</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: #1c1c1c;
+  color: #fff;
+  font-family: Georgia, serif;
+  padding: 24px;
+}
+header {
+  text-align: center;
+  padding: 24px 12px;
+  border-bottom: 2px solid #c89b36;
+}
+header h1 { font-size: clamp(42px, 8vw, 68px); color: #f5e6ca; }
+header p { color: #d5a63d; font-size: 22px; font-style: italic; }
+.container { max-width: 1100px; margin: 30px auto; }
+.section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 28px;
+  padding: 22px;
+  background: #252525;
+  border: 1px solid #39332a;
+  border-radius: 12px;
+}
+.menu { flex: 1; min-width: 0; }
+.menu h2 { color: #f1d49a; margin-bottom: 15px; font-size: 30px; }
+.item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 0;
+  border-bottom: 1px dashed #555;
+  font-size: 16px;
+}
+.price { color: #e6bd64; font-weight: bold; white-space: nowrap; }
+.food {
+  flex: 1;
+  min-height: 190px;
+  background: linear-gradient(135deg, #463729, #211d19);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 88px;
+}
+.bakery { text-align: left; padding: 10px; }
+footer {
+  text-align: center;
+  color: #d5a63d;
+  padding: 25px;
+  border-top: 1px solid #555;
+}
+@media (max-width: 650px) {
+  body { padding: 12px; }
+  .section { flex-direction: column; padding: 16px; }
+  .menu, .food { width: 100%; }
+  .food { min-height: 140px; }
+  .section:nth-child(2) .food { order: 2; }
+  .item { font-size: 14px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Teaboy</h1>
+  <p>Tea Menu</p>
+</header>
+
+<main class="container">
+  <section class="section">
+    <div class="menu">
+      <h2>Main Dishes</h2>
+      <div class="item"><span>Special Masala Chai 250ml</span><span class="price">₹95</span></div>
+      <div class="item"><span>Special Masala Chai 500ml</span><span class="price">₹150</span></div>
+      <div class="item"><span>Special Coffee 250ml</span><span class="price">₹95</span></div>
+      <div class="item"><span>Black Buster Tea</span><span class="price">₹30</span></div>
+      <div class="item"><span>Super Buster Tea</span><span class="price">₹35</span></div>
+      <div class="item"><span>Ginger Tea</span><span class="price">₹35</span></div>
+    </div>
+    <div class="food" aria-label="Tea illustration">☕</div>
+  </section>
+
+  <section class="section">
+    <div class="food" aria-label="Snacks illustration">🍟</div>
+    <div class="menu">
+      <h2>Snacks</h2>
+      <div class="item"><span>Chicken Puff</span><span class="price">₹30</span></div>
+      <div class="item"><span>Egg Puff</span><span class="price">₹25</span></div>
+      <div class="item"><span>Big Samosa</span><span class="price">₹25</span></div>
+      <div class="item"><span>Small Samosa (4 pieces)</span><span class="price">₹20</span></div>
+      <div class="item"><span>Bread Omelette</span><span class="price">₹40</span></div>
+      <div class="item"><span>Cheese Bread Omelette</span><span class="price">₹60</span></div>
+      <div class="item"><span>French Fries</span><span class="price">₹60</span></div>
+      <div class="item"><span>Peri Peri Fries</span><span class="price">₹90</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="menu bakery">
+      <h2>Bakery Items</h2>
+      <div class="item"><span>Osmania</span><span class="price">₹8</span></div>
+      <div class="item"><span>Donut</span><span class="price">₹8</span></div>
+      <div class="item"><span>Chocolate</span><span class="price">₹8</span></div>
+      <div class="item"><span>Ragi</span><span class="price">₹8</span></div>
+      <div class="item"><span>Rusk</span><span class="price">₹8</span></div>
+    </div>
+    <div class="food" aria-label="Bakery illustration">🥐</div>
+  </section>
+</main>
+
+<footer>
+  <h2>Teaboy</h2>
+  <p>Fresh Tea • Tasty Snacks • Happy Moments</p>
+  <p>Thank You! Visit Again ❤️</p>
+</footer>
+</body>
+</html>
